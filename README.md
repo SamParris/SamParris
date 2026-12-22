@@ -37,16 +37,16 @@ My Arch, Neovim and shell setup, version-controlled so any new machine feels lik
 ### 🛠️ Tools & Technologies
 
 <p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=powershell,bash,linux,arch,windows,neovim,vscode,git,github,docker,md" alt="Tools and technologies" />
+  <img src="https://skillicons.dev/icons?i=powershell,bash,linux,arch,windows,neovim,vscode,git,github,docker,nginx,md&theme=dark" alt="Tools and technologies" />
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
-  <img src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant" />
-  <img src="https://img.shields.io/badge/UniFi-0559C9?style=for-the-badge&logo=ubiquiti&logoColor=white" alt="UniFi" />
-  <img src="https://img.shields.io/badge/Synology-B5B5B6?style=for-the-badge&logo=synology&logoColor=black" alt="Synology" />
-  <img src="https://img.shields.io/badge/Plex-EBAF00?style=for-the-badge&logo=plex&logoColor=black" alt="Plex" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Proxmox-0B1426?style=for-the-badge&logo=proxmox&logoColor=E57000" alt="Proxmox" />
+  <img src="https://img.shields.io/badge/Home%20Assistant-0B1426?style=for-the-badge&logo=homeassistant&logoColor=18BCF2" alt="Home Assistant" />
+  <img src="https://img.shields.io/badge/UniFi-0B1426?style=for-the-badge&logo=ubiquiti&logoColor=38BDF8" alt="UniFi" />
+  <img src="https://img.shields.io/badge/Synology-0B1426?style=for-the-badge&logo=synology&logoColor=E2E8F0" alt="Synology" />
+  <img src="https://img.shields.io/badge/Plex-0B1426?style=for-the-badge&logo=plex&logoColor=EBAF00" alt="Plex" />
+  <img src="https://img.shields.io/badge/Claude-0B1426?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
 </p>
 
 ---
@@ -54,8 +54,8 @@ My Arch, Neovim and shell setup, version-controlled so any new machine feels lik
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SamParris&hide_title=true&show_icons=true&include_all_commits=true&theme=dark_github" alt="Sam's GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=SamParris&layout=donut&langs_count=8&theme=dark_github" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SamParris&hide_title=true&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1426&text_color=CBD5E1&icon_color=38BDF8&title_color=38BDF8" alt="Sam's GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=SamParris&layout=donut&langs_count=8&hide_border=true&bg_color=0B1426&text_color=CBD5E1&title_color=38BDF8" alt="Top languages" />
 </p>
 
 ---
