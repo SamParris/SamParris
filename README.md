@@ -54,8 +54,8 @@ My Arch, Neovim and shell setup, version-controlled so any new machine feels lik
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SamParris&hide_title=true&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1426&text_color=CBD5E1&icon_color=38BDF8&title_color=38BDF8" alt="Sam's GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=SamParris&layout=donut&langs_count=8&hide_border=true&bg_color=0B1426&text_color=CBD5E1&title_color=38BDF8" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SamParris&hide_title=true&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&text_color=CBD5E1&icon_color=38BDF8&title_color=38BDF8" alt="Sam's GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=SamParris&layout=donut&langs_count=8&hide_border=true&bg_color=0D1117&text_color=CBD5E1&title_color=38BDF8" alt="Top languages" />
 </p>
 
 ---
