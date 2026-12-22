@@ -37,7 +37,7 @@ My Arch, Neovim and shell setup, version-controlled so any new machine feels lik
 ### 🛠️ Tools & Technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=powershell,bash,linux,arch,windows,neovim,vscode,git,github,docker,nginx,md&theme=dark" alt="Tools and technologies" />
+  <img src="https://skillicons.dev/icons?i=powershell,bash,linux,arch,windows,neovim,vscode,git,github,docker,md&theme=dark" alt="Tools and technologies" />
 </p>
 
 <p align="left">
